@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Markdown Editor</h1>
+            <div class="controls">
+                <input type="text" id="docTitle" placeholder="Document Title">
+                <button id="newDocBtn">New Document</button>
+                <button id="saveBtn">Save Document</button>
+            </div>
+        </header>
+        
+        <div class="main-content">
+            <div class="editor-section">
+                <h3>Markdown Input</h3>
+                <textarea id="markdownInput" placeholder="# Start writing your markdown here..."></textarea>
+            </div>
+            
+            <div class="preview-section">
+                <h3>HTML Preview</h3>
+                <div id="preview" class="preview"></div>
+            </div>
+        </div>
+        
+        <div class="documents-list">
+            <h3>Saved Documents</h3>
+            <ul id="documentsList"></ul>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
